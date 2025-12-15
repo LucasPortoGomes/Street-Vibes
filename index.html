@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Street Vibes - Arte de Rua</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="img/logo estilo arte de rua com efeito de spray e detalhes escorrendo, escrito Street Vibes.png" type="image/x-icon">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+    <div class="container-fluid px-5">
+      <a class="navbar-brand me-auto" href="#">
+        <img src="img/logo estilo arte de rua com efeito de spray e detalhes escorrendo, escrito Street Vibes.png" alt="Street Vibes Logo" class="rounded-pill">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#">História</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Tipos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Locais Icônicos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Cultura</a></li>
+          <li class="nav-item"><button class="btn custom-btn ms-3" type="button">Fale Conosco</button></li>
+          <li class="nav-item"><a class="nav-link" href="#"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#"></a></li>
+          <li class="nav-item"><a class="nav-link" href="#"></a></li>
+          <li class="nav-item">
+            <button class="btn btn-outline-light ms-3" onclick="toggleDarkMode()">🌙</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="text-center py-2" id="contador-visitas">👀 Você já visitou essa página 1 vez nesta sessão.</div>
+
+
+  <!-- Conteúdo Principal -->
+  <div class="container-conteudo">
+    <h2>🖌️ O que é Arte de Rua?</h2>
+    <img src="img/IYJFOZJEZFLUXEUEWBAR7OSUWA.jpg">
+    <p>A arte de rua, também conhecida como arte urbana, é uma forma de expressão artística realizada em espaços públicos. Com mensagens visuais, poéticas ou performáticas, essa arte rompe com os espaços tradicionais de exposição e leva a criatividade diretamente às ruas.</p>
+    <p>Ela é utilizada como meio de protesto, denúncia, comunicação ou apenas como uma forma de embelezar o ambiente urbano. Cada obra expressa a individualidade do artista e reflete aspectos sociais, culturais e políticos da sociedade.</p>
+
+    <h2>📜 História da Arte de Rua</h2>
+    <p>A arte urbana tem origens muito antigas. Na Grécia Pré-Socrática, já existiam artistas que se apresentavam em praças públicas. Na Idade Média, os trovadores usavam poesia e música para entreter a nobreza.</p>
+    <p>A forma moderna da arte de rua surgiu em Nova Iorque, na década de 1970, fortemente influenciada pela cultura Hip-Hop e por manifestações políticas e sociais. Nesse período, muros e trens começaram a ser usados como telas para mensagens visuais e grafites.</p>
+    <p>No Brasil, a arte de rua começou a se destacar em São Paulo também nos anos 70, durante a Ditadura Militar. Nesse contexto, o grafite surgiu como forma de protesto, sem preocupação estética, mas com forte poder comunicativo. Após o fim do regime, a liberdade de expressão impulsionou ainda mais esse movimento.</p>
+    <img src="img/Original1163.jpg">
+
+    <h2>🌆 Arte de Rua no Brasil</h2>
+    <p>O Brasil é um dos grandes centros da arte urbana mundial. As capitais São Paulo, Rio de Janeiro e Belo Horizonte foram pioneiras nas manifestações artísticas nas ruas.</p>
+    <p>Atualmente, a cidade de São Paulo abriga grandes referências culturais ao ar livre, como:</p>
+    <ul>
+      <li>Beco do Batman (Vila Madalena)</li>
+      <img src="img/Beco-do-Batman-Vila-Madalena-1.webp">
+      <li>MAAU – Museu Aberto de Arte Urbana (Zona Norte)</li>
+      <img src="img/MAAU – Museu Aberto de Arte Urbana (Zona Norte).jpg">
+      <li>Centro da cidade de São Paulo</li>
+      <img src="img/3eaf0c6a67dae680fb48159acb55d59a.jpg">
+    </ul>
+    <p>Esses locais se tornaram pontos turísticos e culturais, atraindo visitantes do mundo todo.</p>
+
+    <h2>🎨 Tipos de Arte de Rua</h2>
+    <h4>Grafite</h4>
+    <p>A forma mais reconhecida da arte urbana. Realizados com tinta spray em muros, paredes e fachadas, os grafites transmitem críticas sociais, mensagens poéticas e obras estéticas.</p>
+    <img src="img/grafite.webp">
+
+    <h4>Lambe-Lambe</h4>
+    <p>Cartazes colados em paredes, postes e muros, geralmente com mensagens rápidas e desenhos simbólicos.</p>
+    <img src="img/Lambe-Lambe.jpg">
+
+    <h4>Stencil</h4>
+    <p>Técnica que usa moldes (máscaras de papel, plástico ou metal) para aplicar imagens com precisão. É bastante usada em protestos e campanhas.</p>
+    <img src="img/AC-Stencil-street-art.jpg">
+
+    <h4>Instalações</h4>
+    <p>Obras tridimensionais criadas no espaço urbano. Podem carregar fortes críticas sociais, como o famoso Touro de Ouro instalado em frente à bolsa de valores em 2021.</p>
+    <img src="img/Instalações.avif">
+
+    <h4>Adesivos e Colagens ("Sticker Art")</h4>
+    <p>Utilização de adesivos com mensagens, símbolos ou personagens, aplicados em locais visíveis da cidade.</p>
+    <img src="img/arte-adesivos-sticker-art-caverik-grafite-arte-urbana-5-AVLNLaPJa3T8Xr8b.avif">
+
+    <h4>Cartazes</h4>
+    <p>Uma forma simples e direta de intervenção urbana, usada para comunicar ideias ou protestos.</p>
+    <img src="img/Cartazes.webp">
+    
+    <h2>🎭 Performances e Expressões Vivas</h2>
+    <h4>Teatro de Rua e Música</h4>
+    <p>Apresentações que levam arte cênica e som às ruas, como é comum ver aos domingos na Avenida Paulista. São expressões acessíveis e, muitas vezes, fonte de renda para os artistas.</p>
+    <img src="img/Teatro de Rua e Música 2.webp">
+
+    <h4>Estátuas Vivas</h4>
+    <p>Artistas que se caracterizam e permanecem imóveis em locais públicos. Muito comuns em centros turísticos, são uma forma impressionante de arte corporal.</p>
+    <img src="img/Museu-das-estatuas-vivas.jpg">
+
+    <h4>Dança e Circo</h4>
+    <p>Manifestações que transformam ruas e praças em palcos para a arte e o entretenimento, levando cultura a diferentes públicos.</p>
+    <img src="img/Dança e Circo.jpg">
+
+    <h2>✍️ Poesia Urbana</h2>
+    <p>A poesia também faz parte da arte de rua. Frases, poemas e reflexões são encontrados em paredes, bancos, ônibus e postes, tornando o espaço público um ambiente literário e sensível.</p>
+    <img src="img/Poesia Urbana.jpg">
+
+    <h2>🚫 Arte Marginalizada e Preconceito</h2>
+    <p>Durante muitos anos, a arte urbana foi vista como vandalismo. Por ser realizada sem autorização em locais públicos, era comum que artistas fossem criminalizados.</p>
+    <p>Um exemplo marcante aconteceu em 2017, quando o então prefeito de São Paulo, João Doria, cobriu com tinta cinza o maior mural de grafite da América Latina. A decisão gerou revolta entre artistas e defensores da arte urbana.</p>
+    <p>Apesar disso, o grafite e outras manifestações continuam crescendo, conquistando respeito e espaço na sociedade.</p>
+    <img src="img/Arte Marginalizada e Preconceito.jpg">
+
+    <h2>👟 Cultura, Moda e Estilo de Vida</h2>
+    <p>A arte de rua influencia muito mais do que a estética urbana. Ela é responsável por inspirar estilos de vida, músicas e até o modo de se vestir.</p>
+    <p>Marcas como a Starter acompanharam de perto essa evolução, apoiando artistas desde suas apresentações de rua até grandes palcos. Hoje, fazem parte da identidade visual e cultural de movimentos como o Hip-Hop.</p>
+    <img src="img/Cultura, Moda e Estilo de Vida.webp">
+
+    <h2>🎯 Propósito da Arte Urbana</h2>
+    <p>O principal objetivo da arte de rua é levar arte para todos, sem barreiras, sem ingresso e sem moldura. Ela rompe com as instituições formais da arte e transforma qualquer espaço em galeria.</p>
+    <p>Além disso, serve como voz para lutas sociais, manifestações políticas e resistência cultural. A arte urbana é uma linguagem viva, que comunica, transforma e inspira.</p>
+    <img src="img/Propósito da Arte Urbana.png">
+  </div>
+  
+  <!--Nossos Contatos-->
+  <div class="secao-inferior" id="fim-da-pagina">
+        <div class="fale-conosco">
+            <h3>Fale Conosco</h3>
+            <form action="#" method="POST">
+                <label for="name">Nome:</label>
+                <input type="text" id="name" name="name" placeholder="Seu nome" required>
+    
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+    
+                <label for="message">Mensagem:</label>
+                <textarea id="message" name="message" placeholder="Sua mensagem" rows="3" required></textarea>
+    
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    
+        <div class="cadastro">
+            <h3>Redes Sociais</h3>
+            <form action="#" method="POST">
+                <p></p>
+                <a href="https://www.youtube.com/@zPortoo" target="_blank" class="btn custom-btn">Youtube</a>
+                <p></p>
+                <a href="https://www.instagram.com/lucas_porto7/" target="_blank" class="btn custom-btn">Instagram</a>
+                <p></p>
+                <a href="https://www.linkedin.com/in/lucasportogomes/" target="_blank" class="btn custom-btn">Linkedin</a>
+
+            </form>
+        </div>
+    </div>
+
+    <div class="container text-center my-5">
+  <h4 id="frase">🎤 Gere uma frase sobre a Arte de Rua </h4>
+  <button onclick="mostrarFrase()" class="btn btn-outline-dark mt-3">Nova Frase</button>
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="text-center bg-dark text-white py-1">
+    <p>&copy; 2025 Street Vibes. Todos os direitos reservados.</p>
+  </footer>
+
+    <script>
+      
+      //** Frases **//
+      const frases = [
+        "🎨 'A rua é a minha galeria.' – Eduardo Kobra",
+        "🗯️ 'Se o muro é mudo, o grafite grita.'",
+        "🧠 'A arte urbana é o reflexo da sociedade nas paredes da cidade.'",
+        "💥 'Onde falta voz, sobra spray.'",
+        "🌆 'Transformar o cinza em cor é um ato de resistência.'"
+      ];
+
+      function mostrarFrase() {
+        const indice = Math.floor(Math.random() * frases.length);
+        document.getElementById("frase").textContent = frases[indice];
+      }
+
+      //** Dark Mode **//
+      function toggleDarkMode() {
+        document.body.classList.toggle("dark-mode");
+     }
+
+     //** Contador de Visitas **//
+     if (sessionStorage.visitas) {
+        sessionStorage.visitas = Number(sessionStorage.visitas) + 1;
+      } else {
+        sessionStorage.visitas = 1;
+      }
+      document.getElementById("contador-visitas").textContent =
+        `👀 Você já visitou essa página ${sessionStorage.visitas} ${sessionStorage.visitas == 1 ? 'vez' : 'vezes'} nesta sessão.`;
+
+    </script>
+</body>
+</html>
